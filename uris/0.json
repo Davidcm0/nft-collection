@@ -1,0 +1,23 @@
+{
+    "name": "NFT #0",
+    "description": "This is the first NFT in the collection -- David.",
+    "image": "ipfs://bafybeic247k22radfj7iqzkbfv7rect4gxrfgjz4rqg4im7epkezmtsifq",
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Blue"
+        },
+        {
+            "trait_type": "Eyes",
+            "value": "Green"
+        },
+        {
+            "trait_type": "Mouth",
+            "value": "Smile"
+        },
+        {
+            "trait_type": "Rarity",
+            "value": "0"
+        }
+    ]
+}
